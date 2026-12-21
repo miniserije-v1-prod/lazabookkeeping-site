@@ -5,86 +5,101 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Laza Bookkeeping</title>
 <meta name="description" content="QuickBooks Online bookkeeping for US small businesses and CPA firms. Monthly books, cleanup and reconciliations, closed by the 10th.">
-<meta name="theme-color" content="#ffd23f">
-<meta property="og:title" content="Your books should end in zero.">
+<meta name="theme-color" content="#0b3325">
+<meta property="og:title" content="Behind on your books? Give me 39 seconds.">
 <meta property="og:description" content="QuickBooks Online bookkeeping for US small businesses and CPA firms.">
 <meta property="og:image" content="http://lazabookkeeping.com/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd23f'/%3E%3Cpath d='M16 6c-5 0-7 4.500-7 10s2 10 7 10 7-4.500 7-10-2-10-7-10zm0 5c1.600 0 2 2.200 2 5s-.4 5-2 5-2-2.200-2-5 .4-5 2-5z' fill='%231a1710'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd21f'/%3E%3Cpath d='M16 6c-5 0-7 4.500-7 10s2 10 7 10 7-4.500 7-10-2-10-7-10zm0 5c1.600 0 2 2.200 2 5s-.4 5-2 5-2-2.200-2-5 .4-5 2-5z' fill='%230b3325'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Spline+Sans+Mono:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light;--yellow:#ffd23f;--ink:#1a1710;--red:#cf2a1b;--paper:#fffdf6;--pad:max(5vw,20px)}
+:root{color-scheme:light;--yellow:#ffd21f;--green:#0b3325;--red:#d8382a;--paper:#f6f1e4;--pad:max(6vw,20px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-img{display:block;max-width:100%}
+body{margin:0;background:var(--paper);color:var(--green);font:400 17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,video,canvas{display:block;max-width:100%}
 a{color:inherit}
-h1,h2{font-weight:800;font-stretch:112%;line-height:.98;letter-spacing:-.025em;margin:0;text-wrap:balance}
-h2{font-size:clamp(34px,5vw,64px)}
+h1,h2{font-weight:800;font-stretch:108%;line-height:1.04;letter-spacing:-.022em;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.1vw,46px)}
+h2{font-size:clamp(28px,3vw,44px)}
 p{margin:0}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:700;text-decoration:none;transition:transform .15s}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--green);color:var(--paper);font-weight:700;font-size:16px;text-decoration:none;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
+.btn.y{background:var(--yellow);color:var(--green)}
 
-.hero{background:var(--yellow);min-height:min(100svh,920px);padding:0 var(--pad);display:grid;grid-template:auto 1fr/minmax(0,1.25fr) minmax(0,1fr);column-gap:5vw;position:relative;overflow:hidden}
-header{grid-column:1;padding:26px 0;font-weight:800;font-stretch:112%;font-size:20px;letter-spacing:-.01em}
+.vsl{background:var(--green);color:var(--paper);padding:0 var(--pad) clamp(44px,5vw,72px);text-align:center}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-weight:800;font-size:18px}
 header a{text-decoration:none}
-.say{grid-column:1;align-self:center;padding:16px 0 9vh}
-h1{font-size:clamp(50px,7.6vw,124px)}
-.say p{font-size:clamp(18px,1.5vw,22px);max-width:32em;margin:30px 0 34px}
+header .btn{min-height:44px;padding:0 18px;font-size:15px}
+.vsl h1{margin:clamp(18px,2.6vw,36px) auto 26px}
+.player{position:relative;margin:0 auto;width:min(100%,900px,calc((100svh - 260px)*16/9));min-width:min(100%,520px);border-radius:16px;overflow:hidden;background:#082619;box-shadow:0 0 0 1px #ffffff1f,0 26px 60px #0006}
+.player video{width:100%;height:auto;aspect-ratio:16/9}
+.player button{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--yellow);color:var(--green);font:700 16px Archivo,Arial,sans-serif;cursor:pointer;white-space:nowrap;box-shadow:0 6px 20px #0005}
 
-.tape{grid-column:2;grid-row:1/3;align-self:start;justify-self:center;width:min(100%,480px);transform:rotate(2.5deg);transform-origin:top;margin-top:-24px;filter:drop-shadow(14px 18px 0 #1a171022)}
-.roll{background:#fff;padding:92px 36px 84px;font:400 17px/1.4 "Spline Sans Mono",ui-monospace,Menlo,monospace;
-  clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),95% 100%,90% calc(100% - 14px),85% 100%,80% calc(100% - 14px),75% 100%,70% calc(100% - 14px),65% 100%,60% calc(100% - 14px),55% 100%,50% calc(100% - 14px),45% 100%,40% calc(100% - 14px),35% 100%,30% calc(100% - 14px),25% 100%,20% calc(100% - 14px),15% 100%,10% calc(100% - 14px),5% 100%,0 calc(100% - 14px))}
-.roll div{display:flex;justify-content:space-between;gap:14px;padding:10px 0}
+.zero{background:var(--yellow);padding:0 var(--pad);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:5vw;overflow:hidden}
+.say{align-self:center;padding:60px 0}
+.say h2{font-size:clamp(32px,4vw,58px)}
+.say p{font-size:18px;max-width:31em;margin:20px 0 26px}
+.tape{justify-self:center;width:min(100%,370px);transform:rotate(2.5deg);transform-origin:top;margin:-20px 0 56px;filter:drop-shadow(10px 13px 0 #0b332526)}
+.roll{background:#fff;padding:62px 28px 58px;font:400 14.5px/1.35 "Spline Sans Mono",ui-monospace,Menlo,monospace;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 11px),95% 100%,90% calc(100% - 11px),85% 100%,80% calc(100% - 11px),75% 100%,70% calc(100% - 11px),65% 100%,60% calc(100% - 11px),55% 100%,50% calc(100% - 11px),45% 100%,40% calc(100% - 11px),35% 100%,30% calc(100% - 11px),25% 100%,20% calc(100% - 11px),15% 100%,10% calc(100% - 11px),5% 100%,0 calc(100% - 11px))}
+.roll div{display:flex;justify-content:space-between;gap:14px;padding:7px 0}
 .roll b{font-weight:600;white-space:nowrap}
-.roll hr{border:0;border-top:2px dashed #1a171050;margin:14px 0}
+.roll hr{border:0;border-top:2px dashed #0b332550;margin:10px 0}
 .fix{position:relative;transition:opacity .35s}
-.fix::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:3px;background:var(--red);transform:rotate(-1.2deg) scaleX(1);transform-origin:left;transition:transform .35s;border-radius:2px}
+.fix::after{content:"";position:absolute;left:-5px;right:-5px;top:50%;height:2.5px;background:var(--red);transform:rotate(-1.2deg);transform-origin:left;transition:transform .35s}
 .fix.open::after{transform:rotate(-1.2deg) scaleX(0)}
-.fix:not(.open){opacity:.62}
-.total{display:block!important;border-top:3px solid var(--ink);margin-top:14px;padding-top:16px!important}
-.total output{display:block;font:800 clamp(54px,6vw,88px)/1 Archivo,Arial,sans-serif;font-stretch:100%;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-top:6px}
+.fix:not(.open){opacity:.65}
+.total{display:block!important;border-top:3px solid var(--green);margin-top:10px;padding-top:12px!important}
+.total output{display:block;font:800 54px/1.05 Archivo,Arial,sans-serif;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
 .total.off output{color:var(--red)}
-.roll small{display:block;font-size:13px;margin-top:14px;color:#5d574a}
+.roll small{display:block;font-size:13px;margin-top:8px;color:#56645c}
 
-.work{padding:clamp(72px,11vw,150px) var(--pad)}
-.work ul{list-style:none;margin:clamp(36px,5vw,68px) 0 0;padding:0}
-.work li{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 11em;gap:8px 4vw;align-items:baseline;padding:30px 0;border-top:2px solid var(--ink)}
-.work li:last-child{border-bottom:2px solid var(--ink)}
-.work strong{font-size:clamp(26px,3vw,42px);font-weight:700;letter-spacing:-.02em;line-height:1.08}
-.work span{text-align:right;font-weight:700;font-size:22px;white-space:nowrap}
+.work{padding:clamp(56px,7vw,96px) var(--pad)}
+.work ul{list-style:none;margin:30px 0 0;padding:0}
+.work li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) 9em;gap:6px 4vw;align-items:baseline;padding:20px 0;border-top:2px solid var(--green)}
+.work li:last-child{border-bottom:2px solid var(--green)}
+.work strong{font-size:23px;letter-spacing:-.012em;line-height:1.2}
+.work span{font-weight:700;font-size:17px;white-space:nowrap;text-align:right}
 
-.me{display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:var(--paper)}
-.me img{width:100%;height:100%;max-height:820px;object-fit:cover;object-position:50% 25%}
-.me div{align-self:center;padding:72px var(--pad) 72px 6vw}
-.me p{margin-top:24px;max-width:30em}
+.me{padding:0 var(--pad) clamp(60px,7vw,100px);display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:6vw;align-items:center}
+.me img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:16px}
+.me h2 span{white-space:nowrap}
+.me p{margin-top:16px;max-width:33em}
 
-.end{position:relative;overflow:hidden;background:var(--yellow);padding:clamp(80px,12vw,170px) var(--pad) 36px}
-.end>*{position:relative;z-index:1}
-.end::after{content:"0";content:"0"/"";position:absolute;right:-3vw;top:50%;transform:translateY(-54%);font:800 min(62vw,900px)/.8 Archivo,Arial,sans-serif;font-stretch:112%;color:#f6c425}
-.end h2{font-size:clamp(42px,7vw,104px);max-width:11em}
-.end p{margin:28px 0 32px;max-width:32em;font-size:20px}
-footer{margin-top:clamp(70px,9vw,130px);font-size:14px}
+.far{background:var(--green);color:var(--paper);text-align:center;padding-top:clamp(48px,6vw,80px)}
+.far h2,.far .ask,footer{margin-inline:var(--pad)}
+.far canvas{width:100%;height:clamp(320px,38vw,480px);margin-top:10px}
+.ask{padding:22px 0 0;display:grid;justify-items:center;gap:16px}
+.ask label{font-weight:700;font-size:19px}
+.ask input{width:min(100%,460px);height:44px;accent-color:var(--yellow);cursor:grab}
+.ask p{max-width:34em}
+footer{padding:52px 0 26px;font-size:13px;opacity:.8}
 
 @media(max-width:820px){
-  .hero{display:block;min-height:0;padding-bottom:64px}
-  .say{padding:28px 0 44px}
-  .tape{margin:0 auto;transform:rotate(1.5deg)}.roll{padding:40px 24px 60px;font-size:15px}
-  .work li{grid-template-columns:1fr 11em}.work strong{grid-column:1/3}
-  .me{grid-template-columns:1fr}.me img{max-height:none;aspect-ratio:1}.me div{padding:52px var(--pad) 64px}
+  .zero{display:block}.say{padding:48px 0 34px}.tape{margin:0 auto 52px;transform:rotate(1.5deg);width:min(94%,370px)}.roll{padding:28px 20px 46px;font-size:14px}
+  .work li{grid-template-columns:1fr 9em}.work strong{grid-column:1/3}
+  .me{grid-template-columns:1fr;gap:28px}.me img{max-width:340px}
 }
-@media(max-width:480px){.work li{grid-template-columns:1fr}.work strong{grid-column:auto}.work span{text-align:left}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:560px){.work li{grid-template-columns:1fr}.work strong{grid-column:auto}.work span{text-align:left}.player button{bottom:12px;min-height:44px;padding:0 16px;font-size:14px}.vsl{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<section class="hero">
-  <header><a href="/">Laza Bookkeeping</a></header>
+<section class="vsl">
+  <header><a href="/">Laza Bookkeeping</a><a class="btn y" href="https://www.linkedin.com/in/lazar-djuric-quickbooks">Message me</a></header>
+  <h1>Behind on your books? Give me 39 seconds.</h1>
+  <div class="player">
+    <video id="vsl" src="intro.mp4" poster="poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Lazar explains his QuickBooks Online bookkeeping service"></video>
+    <button id="sound" type="button"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.500v13l11-6.500z" fill="currentColor"/></svg>Play with sound</button>
+  </div>
+</section>
+
+<section class="zero">
   <div class="say">
-    <h1>Your books should end in zero.</h1>
-    <p>I'm Lazar. I work in QuickBooks Online for US small businesses and CPA firms, and I don't stop until your books match your bank.</p>
+    <h2>Your books should end in zero.</h2>
+    <p>I work in QuickBooks Online for US small businesses and CPA firms, and I don't stop until your books match your bank.</p>
     <a class="btn" href="https://www.linkedin.com/in/lazar-djuric-quickbooks">Message me on LinkedIn</a>
   </div>
   <div class="tape"><div class="roll">
@@ -110,22 +125,33 @@ footer{margin-top:clamp(70px,9vw,130px);font-size:14px}
 </section>
 
 <section class="me">
-  <img src="lazar.jpg" width="675" height="900" alt="Lazar, wearing glasses and a blue shirt, in an office">
+  <img src="lazar.jpg" width="1086" height="1448" loading="lazy" alt="Lazar, wearing glasses and a blue shirt, in an office">
   <div>
-    <h2>One person. Your books. No passwords.</h2>
-    <p>You invite me to QuickBooks Online as an accountant user, so you never share a login and can remove me any time.</p>
+    <h2><span>One person.</span> <span>Your books.</span> <span>No passwords.</span></h2>
+    <p>I'm Lazar. You invite me to QuickBooks Online as an accountant user, so you never share a login and can remove me any time.</p>
     <p>I'm a certified QuickBooks Online ProAdvisor (Level 1), based in Serbia, and my day overlaps with US mornings.</p>
   </div>
 </section>
 
-<section class="end">
+<section class="far">
   <h2>How far from zero are you?</h2>
-  <p>Tell me how many months are behind and how many bank and card accounts you have. I'll reply with a fixed quote.</p>
-  <a class="btn" href="https://www.linkedin.com/in/lazar-djuric-quickbooks">Message me on LinkedIn</a>
+  <canvas id="road" role="img" aria-label="A road through the months you are behind, leading to a big zero"></canvas>
+  <div class="ask">
+    <label for="months" id="dist">12 months behind</label>
+    <input id="months" type="range" min="0" max="12" step="0.01" value="12">
+    <p>Tell me how many months are behind and how many bank and card accounts you have. I'll reply with a fixed quote.</p>
+    <a class="btn y" href="https://www.linkedin.com/in/lazar-djuric-quickbooks">Message me on LinkedIn</a>
+  </div>
   <footer>© 2026 Laza Bookkeeping. QuickBooks is a trademark of Intuit Inc. This site is not affiliated with Intuit.</footer>
 </section>
 </main>
 <script>
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+{
+  const v=document.getElementById('vsl'),b=document.getElementById('sound');
+  if(!calm)new IntersectionObserver(e=>{if(e[0].isIntersecting)v.play().catch(()=>{});else v.pause()},{threshold:.25}).observe(v);
+  b.onclick=()=>{v.muted=false;v.loop=false;v.controls=true;v.currentTime=0;v.play();b.remove()};
+}
 {
   // The page ships in its finished state ($0.00); the script only replays how it got there.
   const rows=[...document.querySelectorAll('.fix')],out=document.getElementById('diff'),box=document.querySelector('.total');
@@ -140,8 +166,46 @@ footer{margin-top:clamp(70px,9vw,130px);font-size:14px}
       const tick=t=>{const k=Math.min(1,Math.max(0,(t-t0)/420));show(Math.round(from+(to-from)*k));k<1?requestAnimationFrame(tick):setTimeout(settle,330,i+1)};
       requestAnimationFrame(tick);
     };
-    setTimeout(settle,1000,0);
+    new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();setTimeout(settle,500,0)}},{threshold:.5}).observe(box);
   }
+}
+{
+  // One camera drives along a road. d = months left; a sign for month m stands m units before zero.
+  const c=document.getElementById('road'),g=c.getContext('2d'),r=document.getElementById('months'),l=document.getElementById('dist');
+  const junk=new Image();junk.src='receipts.webp';junk.onload=()=>draw();
+  let W=0,H=0,run=0;
+  const size=()=>{const k=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;c.width=W*k;c.height=H*k;g.setTransform(k,0,0,k,0,0);draw()};
+  const text=(t,x,y,px,col)=>{g.font=`800 ${px}px Archivo,Arial,sans-serif`;g.fillStyle=col;g.fillText(t,x,y)};
+  function draw(){
+    const d=+r.value,hz=H*.3,mid=W/2,half=Math.min(W*.5,520),at=z=>1/(1+z*.5),u0=Math.min(W,900)*.2,edge=half-u0*.56;
+    const gy=s=>hz+(H-hz)*.92*s;
+    g.clearRect(0,0,W,H);g.textAlign='center';g.textBaseline='alphabetic';
+    const glow=g.createRadialGradient(0,0,0,0,0,hz);glow.addColorStop(0,'#2f7a4f');glow.addColorStop(1,'#0b332500');g.save();g.translate(mid,hz);g.scale(Math.min(3.4,W*.5/hz),1);g.fillStyle=glow;g.fillRect(-hz,-hz,2*hz,2*hz);g.restore();
+    const tar=g.createLinearGradient(0,hz,0,H);tar.addColorStop(0,'#061f15');tar.addColorStop(.7,'#061f15');tar.addColorStop(1,'#0b3325');g.fillStyle=tar;g.beginPath();g.moveTo(mid,hz);g.lineTo(mid+half*1.35,H);g.lineTo(mid-half*1.35,H);g.fill();
+    g.fillStyle='#f6f1e4';
+    for(let i=Math.ceil((d-26)*2);i/2<d+1;i++){const z=d-i/2,a=at(z),b=at(z+.2);if(z<-.9||z>d)continue;const w=half*.022;g.globalAlpha=Math.min(1,a*2,d*2);g.beginPath();g.moveTo(mid-w*a,gy(a));g.lineTo(mid+w*a,gy(a));g.lineTo(mid+w*b,gy(b));g.lineTo(mid-w*b,gy(b));g.fill()}
+    g.globalAlpha=1;
+    const z0=at(d),zh=H*.86*z0;text('0',mid,gy(z0)-zh*.02,zh*1.12,'#ffd21f');
+    for(let m=1;m<=12;m++){
+      const z=d-m;if(z<-.95)continue;
+      const s=at(z),side=m%2?1:-1,x=mid+side*edge*s,y=gy(s),u=u0*s;
+      g.globalAlpha=Math.max(0,Math.min(1,(z+.95)*2.2));
+      if(junk.complete&&junk.naturalWidth){const q=u*1.05;g.drawImage(junk,mid-side*edge*s-q/2,y-q*.82,q,q*junk.naturalHeight/junk.naturalWidth)}
+      g.fillStyle='#d9d2bf';g.fillRect(x-u*.03,y-u*.9,u*.06,u*.9);
+      g.fillStyle='#f6f1e4';g.beginPath();g.roundRect(x-u*.5,y-u*1.3,u,u*.62,u*.07);g.fill();
+      text(m,x,y-u*.93,u*.36,'#d8382a');text(m===1?'month':'months',x,y-u*.76,u*.14,'#0b3325');
+    }
+    g.globalAlpha=1;
+    const n=Math.ceil(d-.02);l.textContent=n>0?`${n} ${n===1?'month':'months'} behind`:'You made it to zero';
+  }
+  r.oninput=()=>{cancelAnimationFrame(run);draw()};
+  new ResizeObserver(size).observe(c);document.fonts?.ready.then(()=>draw());
+  if(calm)r.value=6;
+  else new IntersectionObserver((e,o)=>{
+    if(!e[0].isIntersecting)return;o.disconnect();
+    let t0;const go=t=>{t0??=t;const k=Math.min(1,Math.max(0,(t-t0-500)/6500)),q=k<.5?2*k*k:1-(2-2*k)**2/2;r.value=12*(1-q);draw();if(k<1)run=requestAnimationFrame(go)};
+    run=requestAnimationFrame(go);
+  },{threshold:.6}).observe(c);
 }
 </script>
 </body>
